@@ -41,10 +41,22 @@ public class Ejercicio01_AdivinaNumero {
             System.out.println("GAME OVER");    
         }
     }
-
-
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+run:
+Adivina el numero,cuantos intentos quieres: 10
+Que empieze el juego
+Piensa un numero
+5
+MAL,es menor.Intentos restantes: 9
+4
+MAL,es menor.Intentos restantes: 8
+2
+MAL,es menor.Intentos restantes: 7
+1
+MAL,es menor.Intentos restantes: 6
+0
+Bien,Adivinaste
+BUILD SUCCESSFUL (total time: 16 seconds)
  */
 

@@ -11,7 +11,6 @@ import java.util.Scanner;
  * @author Kenny Gualan
  * @version 1.0
  */
-
 public class Ejercicio03_SerieNum2{
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
@@ -22,9 +21,14 @@ public class Ejercicio03_SerieNum2{
         }   
         }
     }
-
-
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+run:
+5/10
+10/12
+15/14
+20/16
+25/18
+30/20
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
